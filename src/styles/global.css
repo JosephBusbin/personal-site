@@ -195,7 +195,7 @@ hr {
   transform: translateY(0);
 }
 
-/* Long-form Markdown output: blog posts, research write-ups, the CV. */
+/* Long-form Markdown output: blog posts, the CV. */
 .prose {
   max-width: var(--measure);
 }

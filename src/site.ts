@@ -36,6 +36,5 @@ export const site = {
 export const navItems = [
   { label: 'Home', href: '/' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Research', href: '/research' },
   { label: 'About', href: '/about' },
 ] as const;

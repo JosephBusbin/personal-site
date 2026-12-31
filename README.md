@@ -42,29 +42,6 @@ Body text in Markdown.
 `draft` are optional. Set `draft: true` to keep something visible in `npm run
 dev` but out of the published site.
 
-## Adding a research entry
-
-Create `src/content/research/my-entry.md`.
-
-```markdown
----
-title: 'Entry title'
-type: academic        # academic | informal | project
-date: 2026-05-01
-venue: 'Journal, conference, or course'   # optional
-authors: ['Joseph Busbin']                # optional
-abstract: >-
-  Short summary shown on the research index and at the top of the entry.
-links:                                    # optional
-  - label: 'PDF'
-    href: 'https://example.com/paper.pdf'
----
-
-Body text in Markdown.
-```
-
-`title`, `type`, `date`, and `abstract` are required.
-
 Frontmatter is validated against the schemas in `src/content.config.ts` when the
 site builds. A typo or missing field fails the build with a clear message rather
 than shipping a broken page.
@@ -80,10 +57,6 @@ doesn't appear.
 The blog is syndicated at `/rss.xml`, regenerated on every build from the same
 posts — nothing to maintain. It's linked in the footer and advertised in every
 page's `<head>` so feed readers discover it automatically.
-
-Research entries are deliberately not in the feed; they get revised over time
-and read poorly as a chronological stream. To change that, edit
-`src/pages/rss.xml.ts`.
 
 ## Editing site-wide things
 

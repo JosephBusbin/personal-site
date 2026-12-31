@@ -13,12 +13,6 @@ export async function getBlogPosts(): Promise<CollectionEntry<'blog'>[]> {
   return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
-/** Research entries, newest first. */
-export async function getResearchEntries(): Promise<CollectionEntry<'research'>[]> {
-  const entries = await getCollection('research', isVisible);
-  return entries.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-}
-
 /** "March 4, 2026" — consistent across every listing and post header. */
 export function formatDate(date: Date): string {
   return date.toLocaleDateString('en-US', {
@@ -33,12 +27,3 @@ export function formatDate(date: Date): string {
 export function isoDate(date: Date): string {
   return date.toISOString().slice(0, 10);
 }
-
-export const researchTypeLabels: Record<
-  CollectionEntry<'research'>['data']['type'],
-  string
-> = {
-  academic: 'Academic',
-  informal: 'Informal',
-  project: 'Project',
-};
