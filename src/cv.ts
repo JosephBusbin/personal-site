@@ -27,7 +27,7 @@ export const education: CvSection = {
   entries: [
     {
       title: 'William & Mary',
-      subtitle: 'B.S., Computational and Applied Mathematics and Statistics; Biology',
+      subtitle: 'B.S., Computational and Applied Mathematics and Statistics',
       dates: 'Expected May 2027',
       location: 'Williamsburg, VA',
       bullets: [

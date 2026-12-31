@@ -9,7 +9,7 @@ export const site = {
   shortTitle: 'Joseph Busbin',
   /** Default meta description; individual pages override it. */
   description:
-    'Joseph Busbin — undergraduate at William & Mary studying Computational and Applied Mathematics and Statistics, and Biology. Writing, research, and code.',
+    'Joseph Busbin — undergraduate at William & Mary studying Computational and Applied Mathematics and Statistics. Writing, research, and code.',
   github: 'https://github.com/JosephBusbin',
   /** Optional. Leave as null to hide the link. */
   linkedin: 'https://www.linkedin.com/in/joseph-busbin/' as string | null,
@@ -36,6 +36,5 @@ export const site = {
 export const navItems = [
   { label: 'Home', href: '/' },
   { label: 'Blog', href: '/blog' },
-  { label: 'Research', href: '/research' },
   { label: 'About', href: '/about' },
 ] as const;

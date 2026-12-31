@@ -7,9 +7,6 @@ import { url } from '../lib/url';
 /**
  * Blog feed at /rss.xml, regenerated on every build. Readers subscribe in a
  * feed app and get new posts automatically -- no mailing list to maintain.
- *
- * Only the blog is syndicated; research entries are revised over time and read
- * poorly as a chronological feed.
  */
 export async function GET(context: APIContext) {
   const posts = await getBlogPosts();
